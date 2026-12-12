@@ -44,8 +44,8 @@ namespace TorrentSearch
             this.Controls.Add(_picWechat);
             this.Controls.Add(_picAlipay);
 
-            _picWechat.Image = LoadOrPlaceholder("wxpay.jpg", "TorrentSearch.wxpay.jpg", 1);
-            _picAlipay.Image = LoadOrPlaceholder("alipay.jpg", "TorrentSearch.alipay.jpg", 2);
+            _picWechat.Image = LoadOrPlaceholder("wxpay.png", "TorrentSearch.wxpay.png", 1);
+            _picAlipay.Image = LoadOrPlaceholder("alipay.png", "TorrentSearch.alipay.png", 2);
         }
 
         private PictureBox MakeQrBox(int x, int y)
