@@ -20,10 +20,10 @@ $cscArgs += ('/win32manifest:' + $manifest)
 $cscArgs += ('/win32icon:' + (Join-Path $srcDir 'app.ico'))
 
 # 将收款码图片作为已命名资源嵌入 exe（与 SponsorForm.cs 中的 embeddedName 保持一致）
-$wxpay  = Join-Path $root 'wxpay.jpg'
-$alipay = Join-Path $root 'alipay.jpg'
-if (Test-Path $wxpay)  { $cscArgs += ('/resource:' + $wxpay  + ',TorrentSearch.wxpay.jpg')  }
-if (Test-Path $alipay) { $cscArgs += ('/resource:' + $alipay + ',TorrentSearch.alipay.jpg') }
+$wxpay  = Join-Path $root 'wxpay.png'
+$alipay = Join-Path $root 'alipay.png'
+if (Test-Path $wxpay)  { $cscArgs += ('/resource:' + $wxpay  + ',TorrentSearch.wxpay.png')  }
+if (Test-Path $alipay) { $cscArgs += ('/resource:' + $alipay + ',TorrentSearch.alipay.png') }
 
 $cscArgs += ('/out:' + $out)
 $cscArgs += $refs

@@ -42,7 +42,7 @@ namespace TorrentSearch
         private void BuildUi()
         {
             this.Text = "设置";
-            this.ClientSize = new Size(770, 560);
+            this.ClientSize = new Size(770, 606);
             this.FormBorderStyle = FormBorderStyle.FixedDialog;
             this.MaximizeBox = false;
             this.MinimizeBox = false;
@@ -52,7 +52,7 @@ namespace TorrentSearch
             // ---------------- 左：资源库 ----------------
             GroupBox gbLeft = new GroupBox();
             gbLeft.Text = "资源库";
-            gbLeft.Bounds = new Rectangle(12, 10, 372, 500);
+            gbLeft.Bounds = new Rectangle(12, 10, 372, 546);
 
             _lvSources = new ListView();
             _lvSources.View = View.Details;
@@ -106,7 +106,7 @@ namespace TorrentSearch
             // ---------------- 右：高级设置 ----------------
             GroupBox gbRight = new GroupBox();
             gbRight.Text = "高级设置";
-            gbRight.Bounds = new Rectangle(396, 10, 362, 500);
+            gbRight.Bounds = new Rectangle(396, 10, 362, 546);
 
             int x = 16, y = 28, dy = 30;
 
@@ -186,14 +186,14 @@ namespace TorrentSearch
             Button btnOk = new Button();
             btnOk.Text = "确定";
             btnOk.DialogResult = DialogResult.OK;
-            btnOk.Bounds = new Rectangle(566, 518, 88, 30);
+            btnOk.Bounds = new Rectangle(566, 562, 88, 30);
             btnOk.FlatStyle = FlatStyle.System;
             btnOk.Click += delegate { Commit(); };
 
             Button btnCancel = new Button();
             btnCancel.Text = "取消";
             btnCancel.DialogResult = DialogResult.Cancel;
-            btnCancel.Bounds = new Rectangle(662, 518, 88, 30);
+            btnCancel.Bounds = new Rectangle(662, 562, 88, 30);
             btnCancel.FlatStyle = FlatStyle.System;
 
             this.Controls.Add(gbLeft);
